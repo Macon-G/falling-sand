@@ -1,6 +1,43 @@
 by: Macon
 
 ## goo
-color: limegreen, #6fdc4a
+color: #79ce43, #6fdc4a, #91df58
 moves: flows
 turns sand into goo (2%)
+becomes biomass when touching water (0.1%)
+becomes parasite when touching parasite (3%)
+
+## biomass
+color: #326b3c, #418349, #285832
+moves: stays
+turns goo into biomass (0.5%)
+turns empty into spore (0.05%)
+becomes infected-biomass when touching parasite (2%)
+becomes fire when touching fire (15%)
+
+## spore
+color: #d9ce87, #e9dda5
+moves: rises
+lasts: 120-300
+then becomes: goo
+
+## parasite
+color: #923bc7, #732aab
+moves: flows
+lasts: 300-600
+turns goo into parasite (3%)
+turns biomass into infected-biomass (2%)
+
+## infected-biomass
+color: #62264f, #843563
+moves: stays
+turns biomass into infected-biomass (1%)
+turns empty into parasite (0.1%)
+becomes biomass when touching antibody (5%)
+
+## antibody
+color: #51cfda, #8aebf0
+moves: flows
+lasts: 300-600
+turns parasite into empty (10%)
+turns infected-biomass into biomass (5%)
