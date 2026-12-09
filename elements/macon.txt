@@ -1,0 +1,6 @@
+by: Macon
+
+## goo
+color: limegreen, #6fdc4a
+moves: flows
+turns sand into goo (2%)
