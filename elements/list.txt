@@ -12,8 +12,8 @@
   once. If GitHub says there's a conflict, see "When something goes wrong"
   in the README. (Usually the answer is: keep both lines.)
 -->
-title: The Sandbox
-theme: night
+title: Microcosm
+theme: space
 
 basics.txt
 macon.txt
