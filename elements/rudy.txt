@@ -1,0 +1,46 @@
+by: Rudy
+
+## biofuel
+color: #bc812f, #d49c45
+moves: flows
+weight: 1.2
+becomes fire when touching fire (40%)
+becomes fire when touching lava (60%)
+turns residue into biofuel (2%)
+
+## extinguisher
+color: #e1e8ed, #b9d3df
+moves: rises
+weight: 0.2
+lasts: 180-360
+turns fire into smoke
+turns acid into residue (20%)
+turns mutagen into residue (20%)
+
+## containment-wall
+color: #62768a, #8194a7
+moves: stays
+turns residue into containment-wall (5%)
+
+## mutagen
+color: #e13c94, #b52c78
+moves: flows
+turns goo into parasite (5%)
+turns biomass into infected-biomass (5%)
+becomes residue when touching extinguisher (20%)
+
+## acid
+color: #d3db36, #a4b72c
+moves: flows
+weight: 2.8
+turns biomass into residue (5%)
+turns infected-biomass into residue (5%)
+turns goo into residue (5%)
+becomes residue when touching extinguisher (20%)
+
+## residue
+color: #96867c, #c1b0a3
+moves: rises
+weight: 0.4
+becomes biofuel when touching biofuel (2%)
+becomes containment-wall when touching containment-wall (5%)
